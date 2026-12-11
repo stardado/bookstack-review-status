@@ -29,7 +29,7 @@ durchsuchbar und über die API auslesbar.
 
 ## Voraussetzungen
 
-- BookStack **v26.03 oder neuer** (Theme-Modul-System). Entwickelt und im Einsatz mit **v26.05.5**.
+- BookStack **v26.03 oder neuer** (Theme-Modul-System). Entwickelt und im Einsatz mit **v26.05.5** und **v26.12**.
 - Zugriff auf das Dateisystem der BookStack-Installation (bzw. auf das Docker-Volume).
 
 ## Installation
